@@ -1,0 +1,16 @@
+{
+  "name": "Разбор вилок",
+  "short_name": "Разбор вилок",
+  "description": "Образовательный гид по сканерам вилок и мониторингу коэффициентов",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#14231d",
+  "icons": [{
+    "src": "/favicon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  }]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f1ea"/>
+  <rect x="720" width="480" height="630" fill="#d9e8ba"/>
+  <circle cx="930" cy="315" r="220" fill="none" stroke="#14231d" stroke-opacity=".2" stroke-width="2"/>
+  <circle cx="930" cy="315" r="145" fill="none" stroke="#14231d" stroke-opacity=".28" stroke-width="2"/>
+  <rect x="790" y="220" width="250" height="130" rx="4" fill="#14231d"/>
+  <text x="820" y="265" fill="#9daaa1" font-family="monospace" font-size="18">LIVE · SCANNER</text>
+  <text x="820" y="315" fill="#d8f25c" font-family="monospace" font-size="34">+4.82%</text>
+  <text x="90" y="170" fill="#14231d" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3">РАЗБОР ВИЛОК</text>
+  <text x="90" y="285" fill="#14231d" font-family="Arial, sans-serif" font-size="88" font-weight="700">Сканеры</text>
+  <text x="90" y="375" fill="#819b13" font-family="Georgia, serif" font-size="88">вилок</text>
+  <text x="90" y="460" fill="#59665f" font-family="Arial, sans-serif" font-size="24">Как выбрать сервис и читать сигналы</text>
+</svg>
